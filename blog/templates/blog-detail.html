@@ -1,0 +1,30 @@
+{% extends "layout.html" %}
+{% load static %}
+
+
+
+      {% block main %}
+      
+      {% static 'assets/img/post-sample-bg.jpg' as post_sample_bg %} 
+
+{% include "includes/banner.html" with title="Blog detail sehife" description="Bura blog sehifesidir" banner_image=post_sample_bg   %}
+
+            <!-- Post Content-->
+        <article class="mb-4">
+            <div class="container px-4 px-lg-5">
+                <div class="row gx-4 gx-lg-5 justify-content-center">
+                    <div class="col-md-10 col-lg-8 col-xl-7">
+                        {% if article.image %}
+                        <img width="200" height="200" src="{{article.image.url}}" alt="">
+                        {% endif %}
+                        <h1>{{article.title}}</h1>
+                        <p>{{article.description}} </p>
+                        <h3>{{article.author}}</h3>
+                        <span>Yaradildi: {{article.created}}</span>
+
+                    </div>
+                </div>
+            </div>
+        </article>
+        
+        {% endblock main %}

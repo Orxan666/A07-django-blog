@@ -1,0 +1,13 @@
+{% extends "layout.html" %}
+{% load static %}
+
+{% block main %}
+
+{% static 'assets/img/home-bg.jpg' as register_bg %} 
+
+{% include "includes/banner.html" with title="Register page" description="Bura register sehifesidir" banner_image=register_bg  %}
+
+<main>
+    <h1>Register PAGE</h1>
+</main>
+{% endblock main %}
